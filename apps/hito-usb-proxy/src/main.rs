@@ -3,9 +3,7 @@ use regex::Regex;
 use serialport::{SerialPort, SerialPortType};
 use std::{
     process::{Command, Stdio},
-    fs,
     io::{self, Read, Write},
-    path::Path,
     time::Duration,
 };
 
